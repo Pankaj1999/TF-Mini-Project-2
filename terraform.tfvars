@@ -1,0 +1,12 @@
+rg-name                       = "mini-project2-rg"
+rg-location                   = "East US"
+vnet1-name                    = "vnet1"
+vnet1-address-space           = ["10.0.0.0/16"]
+vnet1-subnet-name             = "subnet1"
+vnet1-subnet-address-prefixes = ["10.0.1.0/24"]
+vnet2-name                    = "vnet2"
+vnet2-address-space           = ["10.1.0.0/16"]
+vnet2-subnet-name             = "subnet2"
+vnet2-subnet-address-prefixes = ["10.1.1.0/24"]
+network-sec-group-1 = "nsg1"
+network-sec-group-2 = "nsg2"
