@@ -58,3 +58,53 @@ variable "network-sec-group-2" {
   description = "The name of the second network security group"
   type        = string
 }
+
+variable "vnet-peering1-name" {
+  description = "The name of the first virtual network peering"
+  type        = string
+}
+
+variable "vnet-peering2-name" {
+  description = "The name of the second virtual network peering"
+  type        = string
+}
+
+variable "vm_count"{
+  description = "Count of VMs"
+  type = number
+}
+
+variable "vm_size" {
+  description = "The size of the virtual machine"
+  type = string
+}
+
+variable "admin_username" {
+  description = "The admin username for the virtual machine"
+  type        = string
+}
+
+variable "ssh_public_key" {
+  description = "The SSH public key for the virtual machine"
+  type        = string
+}
+
+variable "bastion_subnet_name" {
+  description = "The name of the bastion subnet"
+  type        = string
+}
+
+variable "bastion_address_prefix" {
+  description = "The address prefix for the bastion host"
+  type        = list(string)
+}
+
+variable "bastion_public_ip_name" {
+  description = "The name of the bastion public IP"
+  type        = string
+}
+
+variable "bastion_name" {
+  description = "The name of the bastion host"
+  type        = string
+}
