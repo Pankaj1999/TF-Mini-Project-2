@@ -72,11 +72,22 @@ variable "vnet-peering2-name" {
 variable "vm_count"{
   description = "Count of VMs"
   type = number
+  validation {
+    condition     = var.vm_count > 0 && var.vm_count <= 10
+    error_message = "VM count must be between 1 and 10."
+  }
 }
 
 variable "vm_size" {
   description = "The size of the virtual machine"
   type = string
+  validation {
+    condition = contains(
+      ["Standard_B1s", "Standard_B2s", "Standard_B1ms", "Standard_B2ms"],
+      var.vm_size
+    )
+    error_message = "VM size must be one of: Standard_B1s, Standard_B2s, Standard_B1ms, Standard_B2ms."
+  }
 }
 
 variable "admin_username" {
